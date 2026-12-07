@@ -529,7 +529,7 @@ importers:
         version: 0.2.4(@babel/core@7.29.7(supports-color@10.2.2))(@babel/runtime@8.0.7)(rolldown@1.2.14)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@statelyai/inspect':
         specifier: ^0.4.0
-        version: 0.4.0(ws@8.22.0)(xstate@5.33.3(patch_hash=e93cf3ef96ce4349c3662071e9d49d95ca4d654a3d2cb90112d8abe588a5db38))
+        version: 0.4.0(ws@8.23.0)(xstate@5.33.3(patch_hash=e93cf3ef96ce4349c3662071e9d49d95ca4d654a3d2cb90112d8abe588a5db38))
       '@storybook/tanstack-react':
         specifier: ^10.6.2
         version: 10.6.2(@tanstack/react-router@1.170.45(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tanstack/react-start@1.169.3(esbuild@0.28.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.2.14)(supports-color@10.2.2)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@tanstack/router-core@1.171.38)(@tanstack/start-client-core@1.170.38)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.2(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.1))(supports-color@10.2.2)(typescript@7.0.2)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -821,7 +821,7 @@ importers:
         version: 4.0.3(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@statelyai/inspect':
         specifier: ^0.4.0
-        version: 0.4.0(ws@8.22.0)(xstate@5.33.3(patch_hash=e93cf3ef96ce4349c3662071e9d49d95ca4d654a3d2cb90112d8abe588a5db38))
+        version: 0.4.0(ws@8.23.0)(xstate@5.33.3(patch_hash=e93cf3ef96ce4349c3662071e9d49d95ca4d654a3d2cb90112d8abe588a5db38))
       '@tailwindcss/vite':
         specifier: ^4.3.3
         version: 4.3.3(vite@8.3.4(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -1026,8 +1026,8 @@ importers:
         specifier: ^4.13.13
         version: 4.13.13
       ws:
-        specifier: ^8.22.0
-        version: 8.22.0
+        specifier: ^8.23.0
+        version: 8.23.0
     devDependencies:
       '@types/node':
         specifier: ^22.20.5
@@ -8176,8 +8176,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -11099,10 +11099,10 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@statelyai/inspect@0.4.0(ws@8.22.0)(xstate@5.33.3(patch_hash=e93cf3ef96ce4349c3662071e9d49d95ca4d654a3d2cb90112d8abe588a5db38))':
+  '@statelyai/inspect@0.4.0(ws@8.23.0)(xstate@5.33.3(patch_hash=e93cf3ef96ce4349c3662071e9d49d95ca4d654a3d2cb90112d8abe588a5db38))':
     dependencies:
       fast-safe-stringify: 2.1.1
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      isomorphic-ws: 5.0.0(ws@8.23.0)
       partysocket: 0.0.25
       safe-stable-stringify: 2.5.0
       superjson: 1.13.3
@@ -13197,7 +13197,7 @@ snapshots:
       buffer-image-size: 0.6.4
       entities: 7.0.1
       whatwg-mimetype: 3.0.0
-      ws: 8.22.0
+      ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -13283,9 +13283,9 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isomorphic-ws@5.0.0(ws@8.22.0):
+  isomorphic-ws@5.0.0(ws@8.23.0):
     dependencies:
-      ws: 8.22.0
+      ws: 8.23.0
 
   isows@1.0.6(ws@8.18.0):
     dependencies:
@@ -14521,7 +14521,7 @@ snapshots:
       recast: 0.23.21
       semver: 7.8.5
       use-sync-external-store: 1.7.0(react@19.3.1)
-      ws: 8.22.0
+      ws: 8.23.0
     optionalDependencies:
       '@types/react': 19.3.0
       prettier: 3.9.10
@@ -15152,7 +15152,7 @@ snapshots:
 
   ws@8.21.0: {}
 
-  ws@8.22.0: {}
+  ws@8.23.0: {}
 
   wsl-utils@0.1.0:
     dependencies:
